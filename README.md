@@ -2,6 +2,7 @@
 
 [![PyTorch contributor](https://img.shields.io/badge/PyTorch-Contributor-8250df?logo=github)](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798)
 [![Google Highway contributor](https://img.shields.io/badge/Google_Highway-Contributor-8250df?logo=github)](https://github.com/google/highway/pulls?q=is%3Apr+is%3Amerged+author%3ALittlePyx)
+[![xsimd contributor](https://img.shields.io/badge/xsimd-Contributor-8250df?logo=github)](https://github.com/xtensor-stack/xsimd/commit/475c80436d7ae8bee9026c9a22d5ca42d08bc3b8)
 [![x86-simd-sort contributor](https://img.shields.io/badge/x86--simd--sort-Contributor-8250df?logo=github)](https://github.com/numpy/x86-simd-sort/commit/1dadd5d3e9730d9cfe428460794a76241968feb3)
 [![NumPy pull requests](https://img.shields.io/badge/NumPy-Pull_requests-8250df?logo=github)](https://github.com/numpy/numpy/pulls?q=is%3Apr+author%3ALittlePyx)
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/LittlePyx/badge.svg)](https://hub.xerj.org/contributors/LittlePyx)
@@ -24,6 +25,7 @@ Selected contributions incorporated upstream:
 | **PyTorch** | Added Dynamo support for the iterators used when copying an `OrderedDict`. | [#204199](https://github.com/pytorch/pytorch/commit/06365afc4fb969daa469facafd2dccc09c914dc2) |
 | **Google Highway** | Added support for multiple template arguments in dynamic dispatch. | [#3548](https://github.com/google/highway/pull/3548) |
 | **Google Highway** | Preserved signed-zero counts in VQSort's two-value partition and sorting networks. | [#3543](https://github.com/google/highway/pull/3543) · [#3544](https://github.com/google/highway/pull/3544) |
+| **xsimd** | Added support for 32-bit indices when gathering 64-bit integers with same-architecture batches. | [#1457](https://github.com/xtensor-stack/xsimd/commit/475c80436d7ae8bee9026c9a22d5ca42d08bc3b8) |
 | **x86-simd-sort** | Fixed SIMD compare-exchange to preserve the counts of positive and negative zeros. | [#244](https://github.com/numpy/x86-simd-sort/pull/244) |
 
 **NumPy — open pull requests:** [#33331](https://github.com/numpy/numpy/pull/33331) corrects the stream returned by `MT19937.jumped()`; [#33354](https://github.com/numpy/numpy/pull/33354) proposes skipping BLAS for short contiguous float64 `vecdot` inputs. These changes are not yet merged.
