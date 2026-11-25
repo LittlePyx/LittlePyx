@@ -23,6 +23,7 @@ Selected contributions incorporated upstream:
 | --- | --- | --- |
 | **PyTorch** | Fixed an AOT/Dynamo circular import that could break a later `torch.compile` call. | [#204231](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798) |
 | **PyTorch** | Added Dynamo support for the iterators used when copying an `OrderedDict`. | [#204199](https://github.com/pytorch/pytorch/commit/06365afc4fb969daa469facafd2dccc09c914dc2) |
+| **Google Highway** | Fixed the lane limit in `CappedTag` so table lookups return the correct entries on partial RVV and SVE vectors. | [#3569](https://github.com/google/highway/pull/3569) |
 | **Google Highway** | Added support for multiple template arguments in dynamic dispatch. | [#3548](https://github.com/google/highway/pull/3548) |
 | **Google Highway** | Preserved signed-zero counts in VQSort's two-value partition and sorting networks. | [#3543](https://github.com/google/highway/pull/3543) · [#3544](https://github.com/google/highway/pull/3544) |
 | **xsimd** | Added support for 32-bit indices when gathering 64-bit integers with same-architecture batches. | [#1457](https://github.com/xtensor-stack/xsimd/commit/475c80436d7ae8bee9026c9a22d5ca42d08bc3b8) |
