@@ -1,4 +1,4 @@
-![Yanxi Pan · LittlePyx — AI applications, numerical computing, and systems programming](./assets/profile-banner.webp)
+# ![Yanxi Pan (潘彦茜) · Systems programming, numerical computing, and AI applications · Four-input sorting network](./assets/sorting-network.png)
 
 [![PyTorch contributor](https://img.shields.io/badge/PyTorch-Contributor-8250df?logo=github)](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798)
 [![Google Highway contributor](https://img.shields.io/badge/Google_Highway-Contributor-8250df?logo=github)](https://github.com/google/highway/pulls?q=is%3Apr+is%3Amerged+author%3ALittlePyx)
@@ -7,11 +7,7 @@
 [![NumPy pull requests](https://img.shields.io/badge/NumPy-Pull_requests-8250df?logo=github)](https://github.com/numpy/numpy/pulls?q=is%3Apr+author%3ALittlePyx)
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/LittlePyx/badge.svg)](https://hub.xerj.org/contributors/LittlePyx)
 
-# Yanxi Pan · 潘彦茜
-
-I build software and contribute to open source, with interests in **AI applications, numerical computing, and systems programming**.
-
-My work spans tools for research and reading, floating-point correctness in SIMD libraries, and fixes in the PyTorch ecosystem.
+I work on floating-point correctness in SIMD libraries and compiler internals in PyTorch. I also build tools for finding papers, tracing citations, and reading across languages.
 
 [Website & writing](https://littlepyx.github.io/about/) · [Open-source contributions](#open-source-contributions) · [Selected projects](#selected-projects)
 
