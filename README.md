@@ -49,9 +49,13 @@ Continuous paper discovery and personalized screening, with research maps and re
 
 [Source code](https://github.com/LittlePyx/pi-research) · [Public demo](https://pi-research-agent.qiudao-pika.chatgpt.site/demo) · [Project walkthrough](https://littlepyx.github.io/projects/pi-research/)
 
-![Pi Research Today view with a research brief, reading recommendations, and feedback controls](./assets/pi-research-demo.webp)
+In the **Quantum Physics Experiments** workspace, a search for `atom arrays` finds two papers. Expanding the experimental paper shows why it was recommended.
 
-*The Today view uses public papers and sample recommendation data.*
+![Pi Research library filtered to two atom-array papers, with the reading rationale expanded for the neutral-atom experiment](./assets/pi-research-quantum-library.webp)
+
+Opening the paper brings its overview and the original experimental figure into the same reading view. Figure 1 shows where the processor stores, entangles, and reads out atoms. [Bluvstein et al., Nature, Fig. 1](https://www.nature.com/articles/s41586-023-06927-3/figures/1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+![Pi Research reading view for the neutral-atom processor paper, with the experimental diagram and a link to the publisher’s caption](./assets/pi-research-quantum-reading.webp)
 
 ### Pi Translator · Bilingual reading in Edge
 
