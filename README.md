@@ -1,6 +1,8 @@
-# ![Yanxi Pan (潘彦茜) · Systems programming, numerical computing, and AI applications · Four-input sorting network](./assets/sorting-network.png)
+# Yanxi Pan · 潘彦茜
 
-I'm **Yanxi Pan (潘彦茜)**, a master's student in optical engineering at the University of Electronic Science and Technology of China (UESTC), graduating in 2028. I contribute to **PyTorch, Google Highway, x86-simd-sort, and xsimd**. I also build the paper-discovery and reading tools I use in my own research.
+I contribute to **PyTorch, Google Highway, x86-simd-sort, and xsimd**. I also build tools for finding papers, checking citations, and reading technical documents across languages.
+
+I'm a master's student in optical engineering at the University of Electronic Science and Technology of China (UESTC), graduating in 2028.
 
 [Open-source contributions](#open-source-contributions) · [Selected projects](#selected-projects) · [Portfolio in English](https://littlepyx.github.io/about/en/) · [中文作品集](https://littlepyx.github.io/about/)
 
