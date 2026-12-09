@@ -1,72 +1,79 @@
 # ![Yanxi Pan (潘彦茜) · Systems programming, numerical computing, and AI applications · Four-input sorting network](./assets/sorting-network.png)
 
-[![PyTorch contributor](https://img.shields.io/badge/PyTorch-Contributor-8250df?logo=github)](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798)
-[![Google Highway contributor](https://img.shields.io/badge/Google_Highway-Contributor-8250df?logo=github)](https://github.com/google/highway/pulls?q=is%3Apr+is%3Amerged+author%3ALittlePyx)
-[![xsimd contributor](https://img.shields.io/badge/xsimd-Contributor-8250df?logo=github)](https://github.com/xtensor-stack/xsimd/commit/475c80436d7ae8bee9026c9a22d5ca42d08bc3b8)
-[![x86-simd-sort contributor](https://img.shields.io/badge/x86--simd--sort-Contributor-8250df?logo=github)](https://github.com/numpy/x86-simd-sort/commit/1dadd5d3e9730d9cfe428460794a76241968feb3)
-[![NumPy pull requests](https://img.shields.io/badge/NumPy-Pull_requests-8250df?logo=github)](https://github.com/numpy/numpy/pulls?q=is%3Apr+author%3ALittlePyx)
-[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/LittlePyx/badge.svg)](https://hub.xerj.org/contributors/LittlePyx)
+I'm **Yanxi Pan (潘彦茜)**, a master's student in optical engineering at the University of Electronic Science and Technology of China (UESTC), graduating in 2028. I contribute to **PyTorch, Google Highway, x86-simd-sort, and xsimd**. I also build the paper-discovery and reading tools I use in my own research.
 
-I work on floating-point correctness in SIMD libraries and compiler internals in PyTorch. I also build tools for finding papers, tracing citations, and reading across languages.
-
-[Website & writing](https://littlepyx.github.io/about/) · [Open-source contributions](#open-source-contributions) · [Selected projects](#selected-projects)
+[Open-source contributions](#open-source-contributions) · [Selected projects](#selected-projects) · [Portfolio in English](https://littlepyx.github.io/about/en/) · [中文作品集](https://littlepyx.github.io/about/)
 
 ## Open-source contributions
 
-Selected contributions incorporated upstream:
+| Upstream project | Changes I contributed |
+| --- | --- |
+| **[PyTorch](https://github.com/pytorch/pytorch)** · 106,065 stars | Fixed an AOT/Dynamo import cycle that could break `torch.compile`. Added support for the iterators used to copy an `OrderedDict`. [#204231](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798) · [#204199](https://github.com/pytorch/pytorch/commit/06365afc4fb969daa469facafd2dccc09c914dc2) |
+| **[Google Highway](https://github.com/google/highway)** · 6,018 stars | Fixed table lookups on partial RVV and SVE vectors, and preserved signed zeros in VQSort. [#3569](https://github.com/google/highway/pull/3569) · [#3543](https://github.com/google/highway/pull/3543) · [#3544](https://github.com/google/highway/pull/3544) |
+| **[x86-simd-sort](https://github.com/numpy/x86-simd-sort)** · 1,038 stars | Fixed a SIMD sorting network that could turn a pair of positive and negative zeros into two zeros of the same sign. [#244](https://github.com/numpy/x86-simd-sort/pull/244) |
+| **[xsimd](https://github.com/xtensor-stack/xsimd)** · 2,785 stars | Added 32-bit index support for gathering 64-bit integers. [#1457](https://github.com/xtensor-stack/xsimd/pull/1457) |
 
-| Project | Contribution | Upstream |
-| --- | --- | --- |
-| **PyTorch** | Fixed an AOT/Dynamo circular import that could break a later `torch.compile` call. | [#204231](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798) |
-| **PyTorch** | Added Dynamo support for the iterators used when copying an `OrderedDict`. | [#204199](https://github.com/pytorch/pytorch/commit/06365afc4fb969daa469facafd2dccc09c914dc2) |
-| **Google Highway** | Fixed the lane limit in `CappedTag` so table lookups return the correct entries on partial RVV and SVE vectors. | [#3569](https://github.com/google/highway/pull/3569) |
-| **Google Highway** | Added support for multiple template arguments in dynamic dispatch. | [#3548](https://github.com/google/highway/pull/3548) |
-| **Google Highway** | Preserved signed-zero counts in VQSort's two-value partition and sorting networks. | [#3543](https://github.com/google/highway/pull/3543) · [#3544](https://github.com/google/highway/pull/3544) |
-| **xsimd** | Added support for 32-bit indices when gathering 64-bit integers with same-architecture batches. | [#1457](https://github.com/xtensor-stack/xsimd/commit/475c80436d7ae8bee9026c9a22d5ca42d08bc3b8) |
-| **x86-simd-sort** | Fixed SIMD compare-exchange to preserve the counts of positive and negative zeros. | [#244](https://github.com/numpy/x86-simd-sort/pull/244) |
+<details>
+<summary>More upstream work and open NumPy proposals</summary>
 
-**NumPy — open pull requests:** [#33331](https://github.com/numpy/numpy/pull/33331) corrects the stream returned by `MT19937.jumped()`; [#33354](https://github.com/numpy/numpy/pull/33354) proposes skipping BLAS for short contiguous float64 `vecdot` inputs. These changes are not yet merged.
+- **PyTorch** — Removed an incidental module import during fake-kernel registration. [#204241](https://github.com/pytorch/pytorch/commit/60a770bf6fe42e287b72654522cc76303cb80728)
+- **Google Highway** — Extended dynamic dispatch to functions with multiple template arguments. [#3548](https://github.com/google/highway/pull/3548)
+- **NumPy** — Two open PRs address the stream returned by `MT19937.jumped()` and BLAS overhead for short contiguous `float64` inputs to `vecdot`. [#33331](https://github.com/numpy/numpy/pull/33331) · [#33354](https://github.com/numpy/numpy/pull/33354)
 
-**XERJ Corpus Hub — corpus contribution:** [Pi Zaya was selected for the corpus](https://hub.xerj.org/contributors/LittlePyx), with a [commit](https://github.com/LittlePyx/Pi_zaya/commit/3b1a43e485bab3c73b4dd3dd8b5fddff3d3955cc) that links Noise2Noise conditions to supporting source passages.
+</details>
 
 ## Selected projects
 
-I develop and maintain three tools for finding, reading, and working with research papers.
+### Pi Research · Paper discovery and screening
+
+Pi Research turns a research question into a daily reading brief. Cloudflare Workers searches arXiv and OpenAlex, and D1 keeps the candidate papers and review progress. In the paper-comparison workflow, LangGraph.js coordinates drafting, checking quotations, and revising claims. A restart can resume from the last saved batch.
+
+[Source code](https://github.com/LittlePyx/pi-research) · [Try the demo](https://pi-research-agent.qiudao-pika.chatgpt.site/demo) · [Walkthrough](https://littlepyx.github.io/about/en/#research)
+
+![The Quantum Physics Experiments workspace recommends a paper and shows its experimental setup next to the reason to read it](./assets/pi-research-quantum-brief.webp)
+
+The December 4 quantum physics brief pairs the reported key rates with a diagram of the optical setup. [Dziwulska et al., “Self-stabilized high-dimensional quantum key distribution on a metropolitan free-space link”](https://arxiv.org/abs/2602.22102)
+
+<details>
+<summary>Follow a paper from a library search to its experimental figure</summary>
+
+Searching the same quantum research space for `atom arrays` brings up two papers. The expanded result explains why the experimental paper is worth reading.
+
+![Two papers in an atom-array search, with the experimental paper’s reading rationale expanded](./assets/pi-research-quantum-library.webp)
+
+The paper opens with its overview and the original figure showing the storage, entangling, and readout zones. [Bluvstein et al., Nature, Fig. 1](https://www.nature.com/articles/s41586-023-06927-3/figures/1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+![The paper’s reading view includes the neutral-atom processor diagram and a link to the publisher’s caption](./assets/pi-research-quantum-reading.webp)
+
+</details>
 
 ### Pi Zaya · Literature retrieval and citation tracing
 
-A research assistant for a local academic library, with cross-paper retrieval, evidence-grounded answers, and citations that lead back to source passages.
+Pi Zaya answers questions across a local PDF library and takes the reader back to the page and paragraph behind a claim. FastAPI serves the queries, BM25 retrieves passages, and SQLite stores the library. XERJ Corpus Hub included the [implementation](https://github.com/LittlePyx/Pi_zaya/commit/3b1a43e485bab3c73b4dd3dd8b5fddff3d3955cc) that links Noise2Noise assumptions to their source passages. [XERJ listing](https://hub.xerj.org/contributors/LittlePyx)
 
-[Source code](https://github.com/LittlePyx/Pi_zaya) · [Windows releases](https://github.com/LittlePyx/Pi_zaya/releases) · [Project walkthrough](https://littlepyx.github.io/projects/pi-zaya/)
+[Source code · 102 stars](https://github.com/LittlePyx/Pi_zaya) · [Download for Windows](https://github.com/LittlePyx/Pi_zaya/releases) · [Walkthrough](https://littlepyx.github.io/about/en/#zaya)
 
-![Two Pi Zaya screens showing a cited answer followed by the highlighted passage in the source paper](./assets/pi-zaya-demo.gif)
+![An open citation card identifies the ADMM reference, its DOI, and the section of SCINeRF that cites it](./assets/pi-zaya-citation.webp)
 
-*Demo screenshots show a cited answer and the highlighted source passage.*
-
-### Pi Research · Paper discovery and screening
-
-Continuous paper discovery and personalized screening, with research maps and reading paths built from relevant papers.
-
-[Source code](https://github.com/LittlePyx/pi-research) · [Public demo](https://pi-research-agent.qiudao-pika.chatgpt.site/demo) · [Project walkthrough](https://littlepyx.github.io/projects/pi-research/)
-
-In the **Quantum Physics Experiments** workspace, a search for `atom arrays` finds two papers. Expanding the experimental paper shows why it was recommended.
-
-![Pi Research library filtered to two atom-array papers, with the reading rationale expanded for the neutral-atom experiment](./assets/pi-research-quantum-library.webp)
-
-Opening the paper brings its overview and the original experimental figure into the same reading view. Figure 1 shows where the processor stores, entangles, and reads out atoms. [Bluvstein et al., Nature, Fig. 1](https://www.nature.com/articles/s41586-023-06927-3/figures/1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-![Pi Research reading view for the neutral-atom processor paper, with the experimental diagram and a link to the publisher’s caption](./assets/pi-research-quantum-reading.webp)
+Did SCINeRF introduce the method, or cite earlier work? Opening reference R4 identifies the ADMM paper and the section where SCINeRF cites it.
 
 ### Pi Translator · Bilingual reading in Edge
 
-An Edge extension for bilingual reading across webpages, Overleaf, and PDFs, with research notes, terminology, and user-configured AI providers.
+Pi Translator translates selected text in webpages, PDFs, and Overleaf. In the editor, readers can check a translation against the selected LaTeX while keeping citation keys and equations in view. Built with TypeScript, WXT, and Manifest V3.
 
-[Source code](https://github.com/LittlePyx/Pi-translator) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pi-translator/edfkcddhenkhdkedhnmcebmmfacabcjf) · [Project walkthrough](https://littlepyx.github.io/projects/pi-translator/)
+[Edge Add-ons · 61 active installs](https://microsoftedge.microsoft.com/addons/detail/pi-translator/edfkcddhenkhdkedhnmcebmmfacabcjf) · [Source code](https://github.com/LittlePyx/Pi-translator) · [Walkthrough](https://littlepyx.github.io/about/en/#translator)
 
-![Pi Translator showing an original PDF on the left and the translated passage on the right](./assets/pi-translator-demo.webp)
+![Pi Translator in Overleaf with selected LaTeX, an edited Chinese translation, and the compiled neutrino paper](./assets/pi-translator-overleaf.webp)
 
-*PDF preview with sample translation output. The source paper is [FastVPINNs](https://doi.org/10.21105/joss.06764) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).*
+The edited translation retains the citation key and oscillation formula from the selected paragraph. [Snowmass tau neutrino white paper, p. 15](https://arxiv.org/abs/2203.05591)
 
----
+<details>
+<summary>Search for a term across a PDF</summary>
 
-Currently exploring numerical software, framework internals, and performance engineering while continuing to improve my applications.
+A search for “Poisson” in the extension’s PDF reader returns passages on pages 1, 2, and 4. Selecting a result jumps to its page. [Anandh et al., FastVPINNs](https://doi.org/10.21105/joss.06764) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+![Pi Translator’s PDF reader showing the three page-level matches for Poisson in FastVPINNs](./assets/pi-translator-paper-search.webp)
+
+</details>
+
+*Repository stars and Edge active installs were checked on December 9, 2026.*
