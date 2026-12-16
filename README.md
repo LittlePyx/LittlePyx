@@ -59,11 +59,14 @@ Pi Zaya answers questions across a local PDF library and takes the reader back t
 
 Did SCINeRF introduce the method, or cite earlier work? Opening reference R4 identifies the ADMM paper and the section where SCINeRF cites it.
 
-### Pi Translator · Bilingual reading in Edge
+### Pi Translator · Bilingual reading in Edge and Chrome
 
 Pi Translator translates selected text in webpages, PDFs, and Overleaf. In the editor, readers can check a translation against the selected LaTeX while keeping citation keys and equations in view. Built with TypeScript, WXT, and Manifest V3.
 
-[Edge Add-ons · 61 active installs](https://microsoftedge.microsoft.com/addons/detail/pi-translator/edfkcddhenkhdkedhnmcebmmfacabcjf) · [Source code](https://github.com/LittlePyx/Pi-translator) · [Walkthrough](https://littlepyx.github.io/about/en/#translator)
+**Edge** · 94 cumulative downloads, 64 weekly active users  
+**Chrome** · 157 cumulative downloads
+
+[Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pi-translator/edfkcddhenkhdkedhnmcebmmfacabcjf) · [Chrome Web Store](https://chromewebstore.google.com/detail/pi-translator/kjmmpddgnleabbdnkbocmpknionejgfd) · [Source code](https://github.com/LittlePyx/Pi-translator) · [Walkthrough](https://littlepyx.github.io/about/en/#translator)
 
 ![Pi Translator in Overleaf with selected LaTeX, an edited Chinese translation, and the compiled neutrino paper](./assets/pi-translator-overleaf.webp)
 
@@ -78,4 +81,4 @@ A search for “Poisson” in the extension’s PDF reader returns passages on p
 
 </details>
 
-*Repository stars and Edge active installs were checked on December 9, 2026.*
+*Repository stars as of December 9, 2026. Pi Translator metrics as of December 16, 2026.*
