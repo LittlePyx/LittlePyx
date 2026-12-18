@@ -1,5 +1,13 @@
 # Yanxi Pan · 潘彦茜
 
+[![PyTorch contributor](https://img.shields.io/badge/PyTorch-Contributor-8250df?logo=github)](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798)
+[![Google Highway contributor](https://img.shields.io/badge/Google_Highway-Contributor-8250df?logo=github)](https://github.com/google/highway/pulls?q=is%3Apr+is%3Amerged+author%3ALittlePyx)
+[![xtensor contributor](https://img.shields.io/badge/xtensor-Contributor-8250df?logo=github)](https://github.com/xtensor-stack/xtensor/pulls?q=is%3Apr+is%3Amerged+author%3ALittlePyx)
+[![xsimd contributor](https://img.shields.io/badge/xsimd-Contributor-8250df?logo=github)](https://github.com/xtensor-stack/xsimd/commit/475c80436d7ae8bee9026c9a22d5ca42d08bc3b8)
+[![x86-simd-sort contributor](https://img.shields.io/badge/x86--simd--sort-Contributor-8250df?logo=github)](https://github.com/numpy/x86-simd-sort/commit/1dadd5d3e9730d9cfe428460794a76241968feb3)
+[![NumPy pull requests](https://img.shields.io/badge/NumPy-Pull_requests-8250df?logo=github)](https://github.com/numpy/numpy/pulls?q=is%3Apr+author%3ALittlePyx)
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/LittlePyx/badge.svg)](https://hub.xerj.org/contributors/LittlePyx)
+
 I contribute to **PyTorch, Google Highway, xtensor, x86-simd-sort, and xsimd**. I also build tools for finding papers, checking citations, and reading technical documents across languages.
 
 I'm a master's student in optical engineering at the University of Electronic Science and Technology of China (UESTC), graduating in 2028.
