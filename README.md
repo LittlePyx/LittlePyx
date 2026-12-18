@@ -1,6 +1,6 @@
 # Yanxi Pan · 潘彦茜
 
-I contribute to **PyTorch, Google Highway, x86-simd-sort, and xsimd**. I also build tools for finding papers, checking citations, and reading technical documents across languages.
+I contribute to **PyTorch, Google Highway, xtensor, x86-simd-sort, and xsimd**. I also build tools for finding papers, checking citations, and reading technical documents across languages.
 
 I'm a master's student in optical engineering at the University of Electronic Science and Technology of China (UESTC), graduating in 2028.
 
@@ -10,10 +10,11 @@ I'm a master's student in optical engineering at the University of Electronic Sc
 
 | Upstream project | Changes I contributed |
 | --- | --- |
-| **[PyTorch](https://github.com/pytorch/pytorch)** · 106,065 stars | Fixed an AOT/Dynamo import cycle that could break `torch.compile`. Added support for the iterators used to copy an `OrderedDict`. [#204231](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798) · [#204199](https://github.com/pytorch/pytorch/commit/06365afc4fb969daa469facafd2dccc09c914dc2) |
-| **[Google Highway](https://github.com/google/highway)** · 6,018 stars | Fixed table lookups on partial RVV and SVE vectors, and preserved signed zeros in VQSort. [#3569](https://github.com/google/highway/pull/3569) · [#3543](https://github.com/google/highway/pull/3543) · [#3544](https://github.com/google/highway/pull/3544) |
-| **[x86-simd-sort](https://github.com/numpy/x86-simd-sort)** · 1,038 stars | Fixed a SIMD sorting network that could turn a pair of positive and negative zeros into two zeros of the same sign. [#244](https://github.com/numpy/x86-simd-sort/pull/244) |
-| **[xsimd](https://github.com/xtensor-stack/xsimd)** · 2,785 stars | Added 32-bit index support for gathering 64-bit integers. [#1457](https://github.com/xtensor-stack/xsimd/pull/1457) |
+| **[PyTorch](https://github.com/pytorch/pytorch)** · 106,128 stars | Fixed an AOT/Dynamo import cycle that could break `torch.compile`. Added support for the iterators used to copy an `OrderedDict`. [#204231](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798) · [#204199](https://github.com/pytorch/pytorch/commit/06365afc4fb969daa469facafd2dccc09c914dc2) |
+| **[Google Highway](https://github.com/google/highway)** · 6,043 stars | Fixed table lookups on partial RVV and SVE vectors, and preserved signed zeros in VQSort. [#3569](https://github.com/google/highway/pull/3569) · [#3543](https://github.com/google/highway/pull/3543) · [#3544](https://github.com/google/highway/pull/3544) |
+| **[xtensor](https://github.com/xtensor-stack/xtensor)** · 3,776 stars | Made `xt::flip(a + b)` work without evaluating the sum up front. Fixed unintended writes when flipping all axes and added support for stored `const` ranges in `xt::view`. [#2978](https://github.com/xtensor-stack/xtensor/pull/2978) · [#2977](https://github.com/xtensor-stack/xtensor/pull/2977) |
+| **[x86-simd-sort](https://github.com/numpy/x86-simd-sort)** · 1,041 stars | Fixed a SIMD sorting network that could turn a pair of positive and negative zeros into two zeros of the same sign. [#244](https://github.com/numpy/x86-simd-sort/pull/244) |
+| **[xsimd](https://github.com/xtensor-stack/xsimd)** · 2,788 stars | Added 32-bit index support for gathering 64-bit integers. [#1457](https://github.com/xtensor-stack/xsimd/pull/1457) |
 
 <details>
 <summary>More upstream work and open NumPy proposals</summary>
@@ -81,4 +82,4 @@ A search for “Poisson” in the extension’s PDF reader returns passages on p
 
 </details>
 
-*Repository stars as of December 9, 2026. Pi Translator metrics as of December 16, 2026.*
+*Repository stars as of December 18, 2026. Pi Translator metrics as of December 16, 2026.*
