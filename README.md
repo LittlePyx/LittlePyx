@@ -10,7 +10,7 @@
 
 I contribute to **PyTorch, Google Highway, xtensor, x86-simd-sort, and xsimd**. I also build tools for finding papers, checking citations, and reading technical documents across languages.
 
-I'm a master's student in optical engineering at the University of Electronic Science and Technology of China (UESTC), graduating in 2028.
+I'm a master's student in optical engineering at the University of Electronic Science and Technology of China (UESTC), graduating in 2028. I received third prize in the inaugural Tianfu Cup Quantum Computing Challenge.
 
 [Open-source contributions](#open-source-contributions) · [Selected projects](#selected-projects) · [Portfolio in English](https://littlepyx.github.io/about/en/) · [中文作品集](https://littlepyx.github.io/about/)
 
@@ -18,11 +18,11 @@ I'm a master's student in optical engineering at the University of Electronic Sc
 
 | Upstream project | Changes I contributed |
 | --- | --- |
-| **[PyTorch](https://github.com/pytorch/pytorch)** · 106,217 stars | Fixed an AOT/Dynamo import cycle that could break `torch.compile`. Added support for the iterators used to copy an `OrderedDict`. [#204231](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798) · [#204199](https://github.com/pytorch/pytorch/commit/06365afc4fb969daa469facafd2dccc09c914dc2) |
-| **[Google Highway](https://github.com/google/highway)** · 6,052 stars | Fixed table lookups on partial RVV and SVE vectors, and preserved signed zeros in VQSort. [#3569](https://github.com/google/highway/pull/3569) · [#3543](https://github.com/google/highway/pull/3543) · [#3544](https://github.com/google/highway/pull/3544) |
+| **[PyTorch](https://github.com/pytorch/pytorch)** · 106,281 stars | Fixed an AOT/Dynamo import cycle that could break `torch.compile`. Added support for the iterators used to copy an `OrderedDict`. [#204231](https://github.com/pytorch/pytorch/commit/62280d37c702b9f201a34209c67a0ad35a605798) · [#204199](https://github.com/pytorch/pytorch/commit/06365afc4fb969daa469facafd2dccc09c914dc2) |
+| **[Google Highway](https://github.com/google/highway)** · 6,058 stars | Skipped redundant writes in selection and partial sorting. On 100,000 random finite doubles (AVX2), median time reductions were 10.6% for `VQSelect` (k = 50,000) and 12.0% for `VQPartialSort` (k = 128). [#3632](https://github.com/google/highway/pull/3632) Also fixed RVV and SVE table lookups and preserved signed zeros in VQSort. [#3569](https://github.com/google/highway/pull/3569) · [#3543](https://github.com/google/highway/pull/3543) · [#3544](https://github.com/google/highway/pull/3544) |
 | **[xtensor](https://github.com/xtensor-stack/xtensor)** · 3,777 stars | Made `xt::flip(a + b)` work without evaluating the sum up front. Fixed unintended writes when flipping all axes and added support for stored `const` ranges in `xt::view`. [#2978](https://github.com/xtensor-stack/xtensor/pull/2978) · [#2977](https://github.com/xtensor-stack/xtensor/pull/2977) |
 | **[x86-simd-sort](https://github.com/numpy/x86-simd-sort)** · 1,041 stars | Fixed a SIMD sorting network to preserve the signs of floating-point zeros. [#244](https://github.com/numpy/x86-simd-sort/pull/244) Benchmarked `partial_qsort` against `std::partial_sort` for the smallest 5 or 10 of 100,000 values. [#252](https://github.com/numpy/x86-simd-sort/pull/252) |
-| **[xsimd](https://github.com/xtensor-stack/xsimd)** · 2,790 stars | Added 32-bit index support for gathering 64-bit integers. [#1457](https://github.com/xtensor-stack/xsimd/pull/1457) |
+| **[xsimd](https://github.com/xtensor-stack/xsimd)** · 2,791 stars | Added 32-bit index support for gathering 64-bit integers. [#1457](https://github.com/xtensor-stack/xsimd/pull/1457) |
 
 <details>
 <summary>More upstream work and open NumPy proposals</summary>
@@ -90,4 +90,4 @@ A search for “Poisson” in the extension’s PDF reader returns passages on p
 
 </details>
 
-*Repository stars as of December 21, 2026. Pi Translator metrics as of December 16, 2026.*
+*Repository stars as of December 24, 2026. Pi Translator metrics as of December 16, 2026.*
